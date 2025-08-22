@@ -49,13 +49,10 @@ Releases time-locked tokens to the beneficiary when conditions are met:
 - Transfers tokens and updates lock status
 
 ## Contract Address Details
-
-**Mainnet Contract Address**: [To be added after deployment]
-
-**Testnet Contract Address**: [To be added after deployment]
-
+ST2SEPD5JZA8RABM00GF2T6ADC5VTQEZB4V0F2MCG.TokenTimeLock
 **Contract Deployment Details**: [To be updated with deployment transaction details]
 <img width="1880" height="957" alt="image" src="https://github.com/user-attachments/assets/7815068c-38e3-4965-b7d6-1e72ca9c69b9" />
+
 
 
 
