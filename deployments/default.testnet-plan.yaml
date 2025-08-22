@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: TokenTimeLock
+            expected-sender: ST2SEPD5JZA8RABM00GF2T6ADC5VTQEZB4V0F2MCG
+            cost: 32270
+            path: "contracts\\TokenTimeLock.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
